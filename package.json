@@ -5,7 +5,8 @@
   "description": "Indonesia central government debt clock — static site, no runtime backend.",
   "scripts": {
     "build": "node scripts/build-state.js",
-    "test": "node --test"
+    "test": "node --test",
+    "verify": "node scripts/verify-generated.js"
   },
   "engines": {
     "node": ">=20"

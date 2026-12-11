@@ -38,6 +38,6 @@ Also check the previously stored quarter against the new edition because BI revi
 
 Append the row in ascending order and update `edition`, `edition_en`, `source_url`, and only the workbook filename inside `_note`; preserve the rest of the note. Do not convert USD millions to billions or rupiah, and do not reconcile SULNI government debt against DJPPR's foreign-currency share—they measure different things.
 
-Before building, check the component sum within 0.5% of total and the plan's quarter-over-quarter sanity limits. Run `npm test && npm run build`, confirm the new last row in `public/external-debt.json`, and review the ULN section in both languages. Never hand-edit generated output or relax validators.
+Before building, check the component sum within 0.5% of total and the plan's quarter-over-quarter sanity limits. Run `npm test && npm run build && npm run verify`, confirm the new last row in `public/external-debt.json`, commit the regenerated output with the source data, and review the ULN section in both languages. Never hand-edit generated output or relax validators.
 
 For a standalone update, follow the recurring plan's branch, `data:` commit, and unmerged-PR requirements. Do not commit partial or unverified figures, push to `main`, or merge the PR.

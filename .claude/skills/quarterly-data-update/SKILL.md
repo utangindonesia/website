@@ -21,7 +21,7 @@ Read `AGENTS.md` and all of `docs/plans/recurring-quarterly-data-update.md` firs
    - `.claude/skills/update-central-debt/SKILL.md`
    - `.claude/skills/update-external-debt/SKILL.md`
    An expected release that is not published yet is not a data error: leave that source unchanged, record why, and continue with the other source.
-5. Run the T3 verification pass. `npm test && npm run build` must pass; only source data and regenerated `public/` output may change. Preview both languages and check the hero date/staleness state and ULN quarter/edition.
+5. Run the T3 verification pass. `npm test && npm run build && npm run verify` must pass; only source data and regenerated `public/` output may change. Commit the generated output with the source data. Preview both languages after building and check the hero date/staleness state and ULN quarter/edition.
 6. Create one commit per completed source update using the plan's `data:` prefixes. Push the branch and open an unmerged PR with T4's fully populated body: every changed field, old/new values, sources, cross-checks, skipped fields, and task log. Never push directly to `main` or merge the PR.
 
 ## Data safety

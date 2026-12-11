@@ -146,7 +146,7 @@ memory or from a screenshot.
 
 ## 4. Tasks
 
-Run `npm test && npm run build` before every commit; both must pass. Commit prefix: `data:`.
+Run `npm test && npm run build && npm run verify` before every commit; all three must pass. Commit prefix: `data:`.
 Progress goes in the PR body, not in this file.
 
 ### T0 — Detect what is due (no commit)
@@ -178,7 +178,7 @@ Skip if not due per T0.
 - [ ] Edit `data/debt.json` per §3a: append the row, set `gdp_idr`, then refresh the single-value
       fields whose sources you actually found (table in §3a). Every changed field gets the URL it
       came from. Do not invent `period`/`period_en` wording — copy the pattern already in the file.
-- [ ] `npm test && npm run build`; then
+- [ ] `npm test && npm run build && npm run verify`; then
       `node -e 'const s=require("./public/state.json");console.log(s.official_date,s.rate_per_sec)'`
       — `official_date` is the new quarter-end. Compare `rate_per_sec` with the value on `main`
       (`git show main:public/state.json | node -e 'process.stdin.on("data",d=>console.log(JSON.parse(d).rate_per_sec))'`):
@@ -207,7 +207,7 @@ Skip if not due per T0.
       ±25 % of the previous row; `government` within ±10 % of the previous row.
 - [ ] Edit `data/external-debt.json` per §3b (row + `edition`/`edition_en`/`source_url`/`_note`
       filename). Re-verify the previous row against the new edition.
-- [ ] `npm test && npm run build`; then
+- [ ] `npm test && npm run build && npm run verify`; then
       `node -e 'const u=require("./public/external-debt.json");console.log(u.series.at(-1))'` shows
       the new row. Commit.
 - Acceptance: build `OK`; `git diff main -- data/external-debt.json` shows exactly one appended row
@@ -215,10 +215,10 @@ Skip if not due per T0.
   body explains).
 
 ### T3 — Verification pass (no commit unless something is wrong)
-- [ ] `npm test && npm run build` twice; the second build changes only `generated_at` in
+- [ ] `npm test && npm run build && npm run verify` twice; the second build changes only `generated_at` in
       `public/state.json` / `public/external-debt.json`.
-- [ ] `git status` shows changes only under `data/` and `public/` (public is regenerated; it is
-      fine to commit it or leave it — CI rebuilds either way).
+- [ ] `git status` shows changes only under `data/` and `public/`. Commit the regenerated `public/`
+      output with the source data; PR verification fails if it is missing or stale.
 - [ ] Open `public/index.html` in a browser (or `python3 -m http.server 8080 --directory public`)
       and confirm: the hero shows the new date, no amber stale badge, the ULN card shows the new
       quarter and edition.

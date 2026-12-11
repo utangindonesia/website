@@ -55,9 +55,13 @@ updated Bank Indonesia SULNI/SEKI or BPS figure):
    `data/external-debt.json` from that edition's Table I.1 ("External Debt Position by Group of
    Borrower") — `government`/`central_bank`/`private`/`total`, USD millions. Update `edition` /
    `edition_en` / `source_url` to the new edition.
-4. `npm test && npm run build` locally to sanity-check before pushing (optional — CI does this too).
-5. Push to `main`. The Action rebuilds `public/state.json`, `public/external-debt.json`, and both
-   HTML pages and commits them; Cloudflare Pages deploys the new commit within a minute or two.
+4. Run `npm test && npm run build && npm run verify` locally. Commit the regenerated `public/`
+   output with the source data; `verify` fails if either language's official figure/date or the
+   published JSON does not match `data/`.
+5. Preview the regenerated `public/` directory only after building. Push to `main`; the Action
+   rebuilds and commits any remaining generated changes, then Cloudflare Pages deploys the new
+   commit within a minute or two. Pull requests run the same verification before their build so a
+   source-only update cannot pass review with stale preview output.
 
 That's the entire update — no other files should need to change for a routine quarterly refresh.
 
@@ -92,7 +96,8 @@ reliably if a release is overdue.
 npm test           # node:test — pure-function unit tests, no browser needed
 npm run build       # regenerates public/state.json, public/index.html, public/en/index.html,
                      # public/404.html, public/_headers, and the hashed assets/* -> public/* files
-python3 -m http.server 8080 --directory public   # or any static file server, to preview
+npm run verify       # fails when generated official figures/dates or published JSON lag data/*.json
+python3 -m http.server 8080 --directory public   # preview after build + verify
 ```
 
 There's still no bundler. `assets/*.js` ship as ES modules (`<script type="module">`) exactly as

@@ -35,6 +35,6 @@ Update `gdp_idr._note` and `gdp_idr.source_url` with the new ratio, date, and UR
 
 Append one row to `debt_series` and make only the sourced changes described above. Never hand-edit `public/`; regenerate it with `npm run build`.
 
-Run `npm test && npm run build`, then inspect `public/state.json`: `official_date` must be the new quarter-end. Compare `rate_per_sec` with `main` as described in T1; it should remain within 0.5×–2× of the previous value and within the plan's absolute sanity band. Review the final diff against the sources and ensure every changed value has a current citation.
+Run `npm test && npm run build && npm run verify`, then inspect `public/state.json`: `official_date` must be the new quarter-end. The verification also requires both generated HTML pages to contain the new official figure and date; commit that generated output with the source data. Compare `rate_per_sec` with `main` as described in T1; it should remain within 0.5×–2× of the previous value and within the plan's absolute sanity band. Review the final diff against the sources and ensure every changed value has a current citation.
 
 For a standalone update, follow the recurring plan's branch, `data:` commit, and unmerged-PR requirements. Do not commit partial or unverified figures, push to `main`, or merge the PR.

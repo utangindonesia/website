@@ -9,6 +9,7 @@ The provider-specific guide files (`CLAUDE.md`, `GEMINI.md`, `COPILOT.md`, and `
 ```
 npm test            # node:test — runs scripts/lib/*.test.js and assets/*.test.js
 npm run build        # node scripts/build-state.js — regenerates all build output (see below)
+npm run verify       # checks generated debt figures/dates against data/*.json; run after building
 node --test scripts/lib/debt-math.test.js   # run a single test file
 node --test --test-name-pattern="precision" # run tests matching a name pattern
 python3 -m http.server 8080 --directory public   # preview the built site (or any static server)
