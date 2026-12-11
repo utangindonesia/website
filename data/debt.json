@@ -2,7 +2,8 @@
   "debt_series": [
     { "date": "2025-12-31", "debt_idr": "9637900000000000", "source_url": "https://nasional.kontan.co.id/news/posisi-utang-pemerintah-indonesia-tembus-rp-9637-triliun-rasio-terhadap-pdb-4046" },
     { "date": "2026-03-31", "debt_idr": "9920400000000000", "source_url": "https://ekonomi.bisnis.com/read/20260508/9/1972274/utang-pemerintah-kuartal-i2026-tembus-rp99204-triliun-rasio-4075-terhadap-pdb" },
-    { "date": "2026-06-30", "debt_idr": "10293690000000000", "source_url": "https://www.cnbcindonesia.com/news/20260812054727-4-758427/utang-pemerintah-rp10293-triliun-masih-aman-ini-penjelasan-kemenkeu" }
+    { "date": "2026-06-30", "debt_idr": "10293690000000000", "source_url": "https://www.cnbcindonesia.com/news/20260812054727-4-758427/utang-pemerintah-rp10293-triliun-masih-aman-ini-penjelasan-kemenkeu" },
+    { "date": "2026-09-30", "debt_idr": "10326930000000000", "source_url": "https://www.cnbcindonesia.com/market/20261105190136-17-782759/utang-pemerintah-rp103269-t-di-kuartal-iii-2026-setara-4030-pdb" }
   ],
   "population": {
     "value": 287100000,
@@ -11,50 +12,50 @@
     "source_url": "https://www.bps.go.id/en/statistics-table/3/WVc0MGEyMXBkVFUxY25KeE9HdDZkbTQzWkVkb1p6MDkjMw==/jumlah-penduduk-menurut-kelompok-umur-dan-jenis-kelamin.html"
   },
   "workers": {
-    "value": 147670000,
-    "note": "147,67 juta penduduk bekerja (Sakernas, Feb 2026)",
-    "note_en": "147.67 million employed persons (Sakernas, Feb 2026)",
-    "source_url": "https://www.kompas.id/artikel/en-sakernas-februari-2026-indonesia-dinilai-baru-menciptakan-more-jobs-belum-better-jobs"
+    "value": 147990000,
+    "note": "147,99 juta penduduk bekerja (Sakernas, Agustus 2026)",
+    "note_en": "147.99 million employed persons (Sakernas, August 2026)",
+    "source_url": "https://www.bps.go.id/id/pressrelease/2026/11/05/169961/tingkat-pengangguran-terbuka--tpt--sebesar-4-75-persen---rata-rata-upah-buruh-sebesar-3-42-juta-rupiah.html"
   },
   "gdp_idr": {
-    "value": "24948000000000000",
-    "_note": "Annual GDP implied from the officially reported debt-to-GDP ratio (41.26% at 2026-06-30 debt of Rp10,293.69T), not itself a single official BPS line item — BPS reports nominal GDP per quarter, not a ready trailing-annual total. See source for the ratio this was derived from.",
-    "source_url": "https://www.cnbcindonesia.com/news/20260812054727-4-758427/utang-pemerintah-rp10293-triliun-masih-aman-ini-penjelasan-kemenkeu"
+    "value": "25625000000000000",
+    "_note": "Annual GDP implied from the officially reported debt-to-GDP ratio (40.30% at 2026-09-30 debt of Rp10,326.93T), not itself a single official BPS line item — BPS reports nominal GDP per quarter, not a ready trailing-annual total. See source for the ratio this was derived from.",
+    "source_url": "https://www.cnbcindonesia.com/market/20261105190136-17-782759/utang-pemerintah-rp103269-t-di-kuartal-iii-2026-setara-4030-pdb"
   },
-  "sbn_share_pct": { "value": 87.1, "source_url": "https://www.liputan6.com/bisnis/read/8268279/utang-pemerintah-tembus-rp-10293-triliun-per-juni-2026-intip-komposisinya" },
+  "sbn_share_pct": { "value": 86.79, "source_url": "https://www.cnbcindonesia.com/market/20261105190136-17-782759/utang-pemerintah-rp103269-t-di-kuartal-iii-2026-setara-4030-pdb" },
   "fx_debt_share_pct": {
     "value": 20.61,
     "_note": "This is SBN's own foreign-currency share (porsi SBN valas), not total-debt FX share — that specific total-debt breakdown was not available from public reporting. Card note wording reflects this.",
     "source_url": "https://economy.okezone.com/read/2026/08/13/320/3235839/porsi-sbn-valas-indonesia-naik-dinilai-risiko-pelemahan-rupiah-dan-beban-utang"
   },
   "interest_ytd_idr": {
-    "value": 281600000000000,
-    "period": "Realisasi Januari–Juni 2026",
-    "period_en": "January–June 2026 realization",
-    "source_url": "https://news.ddtc.co.id/berita/nasional/1813010/pembayaran-bunga-utang-2026-diusulkan-hampir-rp600-triliun"
+    "value": 444500000000000,
+    "period": "Realisasi Januari–September 2026",
+    "period_en": "January–September 2026 realization",
+    "source_url": "https://nasional.kontan.co.id/news/pembayaran-bunga-utang-pemerintah-capai-rp-4445-triliun-hingga-september-2026"
   },
   "interest_annual_idr": {
     "value": 599440000000000,
     "source_url": "https://investortrust.id/macro/100822/kemenkeu-jaga-belanja-bunga-utang-2026-tak-melebar-dari-rp-599-44-triliun"
   },
   "deficit_ytd_idr": {
-    "value": 196500000000000,
-    "period": "Realisasi Januari–Juni 2026",
-    "period_en": "January–June 2026 realization",
-    "source_url": "https://ekonomi.bisnis.com/read/20260726/10/1991138/defisit-apbn-tembus-rp1965-triliun-terbebani-bunga-utang-masa-lalu"
+    "value": 319000000000000,
+    "period": "Realisasi Januari–September 2026",
+    "period_en": "January–September 2026 realization",
+    "source_url": "https://nasional.kontan.co.id/news/pembayaran-bunga-utang-pemerintah-capai-rp-4445-triliun-hingga-september-2026"
   },
   "deficit_law_limit_pct_gdp": 3.0,
   "debt_law_limit_pct_gdp": 60,
   "avg_tenor_years": {
-    "value": 7.7,
+    "value": 8.3,
     "note": "Rata-rata tertimbang sisa jatuh tempo seluruh portofolio (ATM)",
     "note_en": "Weighted average time to maturity of the whole portfolio (ATM)",
-    "source_url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/B38F31E4-37E1-43A8-9A69-8AC929F40679"
+    "source_url": "https://www.cnbcindonesia.com/market/20261012064354-17-775167/utang-ri-rp494-t-per-september-strategi-pembiayaan-q4-jadi-sorotan"
   },
   "fx_reserves_usd": {
-    "value": 145300000000,
+    "value": 146300000000,
     "months_equiv": 5.3,
-    "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2815126.aspx"
+    "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2821426.aspx"
   },
   "gdp_comparison": [
     { "country": "Malaysia", "country_en": "Malaysia", "pct": 65.3 },

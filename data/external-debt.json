@@ -1,9 +1,9 @@
 {
   "unit": "USD million",
-  "edition": "SULNI Agustus 2026",
-  "edition_en": "SULNI August 2026",
-  "source_url": "https://www.bi.go.id/en/statistik/ekonomi-keuangan/sulni/Pages/SULNI-Agustus-2026.aspx",
-  "_note": "Quarter-end positions from SULNI Table I.1 \"Posisi Utang Luar Negeri Menurut Kelompok Peminjam\" / \"External Debt Position by Group of Borrower\" (Juta USD / Million of USD), sheet TabI.1 of TABEL_INDONESIA Ags26_value.xlsx (in the edition's Documents .zip). government = row 1.1 Pemerintah/Government; central_bank = row 1.2 Bank Sentral/Central Bank; private = row 2 Swasta/Private; total = row TOTAL (1+2). Government includes SBN held by non-residents. This edition's Table I.1 carries full monthly detail only from January 2015 onward; 2014 is a single year-end (December) figure in the source table, so the series starts at 2014-12-31 rather than 2014-03-31 -- 2014 Q1-Q3 are not present in any table of this edition and have been left out rather than estimated. Cross-checked against the edition's headline figures: government and total at 2026-06-30 match the ~USD 216.3bn / ~USD 453.4bn already recorded in data/debt.json.",
+  "edition": "SULNI November 2026",
+  "edition_en": "SULNI November 2026",
+  "source_url": "https://www.bi.go.id/en/statistik/ekonomi-keuangan/sulni/Pages/SULNI-November-2026.aspx",
+  "_note": "Quarter-end positions from SULNI Table I.1 \"Posisi Utang Luar Negeri Menurut Kelompok Peminjam\" / \"External Debt Position by Group of Borrower\" (Juta USD / Million of USD), sheet TabI.1 of TABEL_INDONESIA Nov26_value.xlsx (in the edition's Documents .zip). government = row 1.1 Pemerintah/Government; central_bank = row 1.2 Bank Sentral/Central Bank; private = row 2 Swasta/Private; total = row TOTAL (1+2). Government includes SBN held by non-residents. This edition's Table I.1 carries full monthly detail only from January 2015 onward; 2014 is a single year-end (December) figure in the source table, so the series starts at 2014-12-31 rather than 2014-03-31 -- 2014 Q1-Q3 are not present in any table of this edition and have been left out rather than estimated. Cross-checked against the edition's headline figures: government and total at 2026-09-30 match the ~USD 220.2bn / ~USD 458.9bn reported by Bank Indonesia. The November edition revises the 2026-06-30 private and total values; the previous row below reflects the revised Table I.1.",
   "series": [
     {
       "date": "2014-12-31",
@@ -329,10 +329,17 @@
     },
     {
       "date": "2026-06-30",
-      "total": 453369,
+      "total": 455407,
       "government": 216293,
       "central_bank": 42459,
-      "private": 194617
+      "private": 196655
+    },
+    {
+      "date": "2026-09-30",
+      "total": 458925,
+      "government": 220210,
+      "central_bank": 42443,
+      "private": 196272
     }
   ]
 }
